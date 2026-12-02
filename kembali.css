@@ -1,0 +1,39 @@
+.btn-kembali {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 16px;
+    background: #FFFFFF;
+    color: #355B49;
+    border: 1px solid #DDE5DC;
+    border-radius: 9px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.btn-kembali:hover {
+    background: #EEF2EC;
+}
+
+/* untuk halaman tanpa header berwarna */
+.btn-kembali.pojok {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+}
+
+/* untuk keranjang.php dan checkout.php */
+.header {
+    position: relative;
+    padding-right: 135px;
+}
+
+.header .btn-kembali {
+    position: absolute;
+    right: 6%;
+    top: 50%;
+    transform: translateY(-50%);
+}
